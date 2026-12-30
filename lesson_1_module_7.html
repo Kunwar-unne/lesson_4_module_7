@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width= , initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+
+<link rel="StyleSheet" href="lesson_1_module_7.css">
+</head>
+<body>
+    <nav id="nav" class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">Kunwar</a>
+                <button class="navbar-toggler" data-toggle="collapse" data-target="#links" aria-label="Toggle navigation">
+                    <span class="navbar-toggle-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="links">
+                    <ul class="navbar-nav ml-auto align-items-lg-center">
+                        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#journey">Journey</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#project">Project</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contacts">Contacts</a></li>
+                    </ul>
+                </div>
+        </div>
+    </nav>
+
+    <main>
+
+
+        <header id="home">
+            <div class="container pt-5">
+                <div class="row align-items-end">
+                    <div class="col-lg-"-7 mb-5 pb-lg-5>
+                        <p id="greetings" clsss="label">Welcome to my portfolio, <b><i>human.</b></i></p>
+                        <h1 class="mb-4">I am Kunwar.I build games, make websites and apps that fix <span class="h1">Real Problems.</span></h1>
+                        <p><small>PS:People call me from an another planet lol</small></p>
+                        <header id="home">
+        <p class="lead mb-4">I am Kunwar in Class 7. I started with normal HTML and now write JavaScript.Right now I am building a recipe page.</p>
+        <a class="btn btn-primary mr-2 mb-2" href="#projects">See my work</a><a class="btn btn-outline-primary mb-2" href="#contact">Say hello</a>
+      </div>
+      <div class="col-lg-5">
+        <img src="" class="img-fluid" alt="Illustration of Kunwar, a smiling student with glasses and punjabi hair, in front of a mirror">
+      </div>
+    </div>
+  </div>
+</header>
+ <!--About-->
+
+    <section id="about" class="py-5">
+        <div class="row-rule-5">
+            <div class="container">
+                <div class="row rule pt-4">
+                    <div class-="col-md-3 mb-3"><p class="label">About</p></div>
+                    <div class="col-md-4">
+                        <p class="big">I like turning small, irritating problems into fun. little games and websites
+                            for people to learn how to fix them while them being fun and educating.I started out with a small piece
+                            of code and a little bit of learning and now I am building my own website!Throughout my journey, i've gone from simple html, to css and 
+                            bootstrap, then moved on to app inventor using javascript all the way to building this website.</p>
+                            <p class-="mt-4"><span class="label">Fun Fact</span> I am a punjabi student learning coding.I never learned how to read punjabi so I always ask
+                            someone to translate it.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="journey" class="py-5">
+        <div class="container">
+            <div class="row rule pt-4">
+                <div class="col-md-3 mb-3"><p class="label">Journey</p></div>
+                <div class="col-md-9">
+                    <h2 class="mb-4">How I got here</h2>
+                    <ol class="timeline list-unstyled">
+                        <li><p class="label mb-1">Step 1</p><h5>HTML</h5><p>A small little code to tell about myself</p></li>
+                        <li><p class="label mb-1">Step 2</p><h5>CSS</h5><p>Coloring the headings and body of a website</p></li>
+                        <li><p class="label mb-1">Step 3</p><h5>Bootstrap</h5><p>Using already built css code to make better websites</p></li>
+                        <li><p class="label mb-1">Step 4</p><h5>JavaScript</h5><p>Making my page react to stuff I do, like a To-Do list, rolling dice, lucky draw etc.</p></li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-5">
+    <div class="container">
+        <div class="row rule pt-4">
+            <div class="col-md-3 mb-3"><p class="label">Projects</p></div>
+            <div class="col-md-9">
+                <h2 class="mb-4">Things I have built</h2>
+                <button class="active" onclick="filterProjects('all', this) ">All</button>
+                <button class="active" onclick="filterProjects('javascript', this) ">JavaScript</button>
+                <button class="active" onclick="filterProjects('css', this) ">CSS</button>
+                <button class="active" onclick="filterProjects('web', this) ">web</button>
+                <div id="grid" class="row filter-all">
+                    <div class="col-md-6 mb-5 project javascript">
+                        <img src="Kunwar_project_1.jpeg" class="img-fluid mb-3" alt="Game profile showing Results of Kunwar Partap Singh.Score is 75/100, 
+                       Top score is false, Rank is silver and 5 stars">
+                       <p class="label mb-1">Game Profile</p>
+                       <h5>Game profile</h5>
+                       <p>Problem:I didnt get a game profile in the game I was playing.Fix:I made a website that shows  a game profile when you add your user.
+                      Result:Every player is using it.</p><button class="link-btn" data-toggle="modal" data-target="#modal" onclick="showDetails(this)" data-desc="Made
+                      in JavaScript.Shows a game profile that includes Result, Name, Score, top score rank and how many stars you have based 
+                      on your gameplay.">Read more</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <section id="projects" class="py-5">
+    <div class="container">
+        <div class="row rule pt-4">
+            <div class="col-md-3 mb-3"><p class="label">Projects</p></div>
+            <div class="col-md-9">
+                <div class="row">
+                    <div class="col-md-6 mb-5 project javascript">
+                        <img src="Kunwar_project_2.jpeg" class="img-fluid mb-3" alt="Text fixer tool created using Java script, html and css.The page contains a type checker, Date type converter, Sentence fixer and Error catcher.">
+                       <p class="label mb-1">Text fixer Tool</p>
+                       <h5>Text fixer tool</h5>
+                       <p>Problem:I had a lot of problem with texting and typing.Fix:I made a website that teaches you typing, tells you how to fix your sentences and etc..
+                      Result:My typing has gotten significantly better.</p>
+                      <button class="link-btn" data-toggle="modal" data-target="#modal" onclick="showDetails(this)" data-desc="Made
+                      in JavaScript.A text fixer tool that helps with your texting, fixes your sentences and even catches some error in your word spelling, 
+                      and in sentences.">Read more</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="row rule pt-4">
+            <div class="col-md-3 mb-3"><p class="label">Projects</p></div>
+            <div class="col-md-9">
+                <div class="row">
+                    <div class="col-md-6 mb-5 project web">
+                        <img src="Kunwar_project_3.jpeg" class="img-fluid mb-3" alt="SuperHero card made using javascript, html and css.These card contain 4 super heros, each with their own power.">
+                       <p class="label mb-1">Super hero card</p>
+                       <h5>Super hero cards</h5>
+                       <p>Problem:I had my action figures but I had problem remebering what they were and what their problems were.Fix:I made a website that tells you all the names and power they have.
+                      Result:Now, I never forget my superhero's names and powers.</p>
+                      <button class="link-btn" data-toggle="modal" data-target="#modal" onclick="showDetails(this)" data-desc="Made
+                      in HTML.Crads that show superhero's names, their power and special abilities.Also it shows their weaknesses too.">Read more</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+        <div class="container">
+        <div class="row rule pt-4">
+            <div class="col-md-3 mb-3"><p class="label">Projects</p></div>
+            <div class="col-md-9">
+                <div class="row">
+                    <div class="col-md-6 mb-5 project css">
+                        <img src="Kunwar_project_4.jpeg" class="img-fluid mb-3" alt="A song sorter, built to sort you songs into one big playlist.">
+                       <p class="label mb-1">Playlist sorter</p>
+                       <h5>Playlist sorter</h5>
+                       <p>Problem:I had Spotify, but it required a subscription to make a playlist.Fix:I made a website that puts all your songs in a playlist.
+                      Result:Now, I have all my songs into an organized playlist.</p>
+                      <button class="link-btn" data-toggle="modal" data-target="#modal" onclick="showDetails(this)" data-desc="Made
+                      in CSS.A Playlist Sorter that sorts each and every sone you have into one, big organized list.You can listen to it 
+                      A-Z or Vice-Versa!.">Read more</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </section>
+</main>
+
+<footer class="py-4 text-center">&copy;<span id="year"></span>Kunwar.Built with CSS, HTML, JavaScript, Bootstrap and the help of my teacher, Zeeshan Hawaldar</footer>
+
+<!--Modal, filled with lesson_1_module_7.js-->
+
+<div class="modal fade" id="modal" tabindex="-1" role="dialog" aria-labelledby="modalTitle" aria-hidden="true">
+    <div ></div>
+</div>
+</body>
+</html>
